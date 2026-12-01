@@ -1,1 +1,1 @@
-module.exports = { rateLimitPerMin: 60 };
+module.exports = { rateLimitPerMin: 600 };
